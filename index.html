@@ -69,7 +69,7 @@
     </a>
     <a class="btn-secondary" href="redkin://">Open RedKin App</a>
 
-    <p class="note">Redirecting to Google Play Store…</p>
+    
   </div>
    <footer>
         <p>&copy; 2026 Redkin App. All rights reserved.</p>
@@ -79,19 +79,7 @@
             <a href="deletion.html">Data Deletion</a>
         </div>
     </footer>
-  <script>
-    (function () {
-      var playUrl = "https://play.google.com/store/apps/details?id=com.redkin.app.health";
-      var isAndroid = /Android/i.test(navigator.userAgent || "");
-      if (isAndroid) {
-        // Try opening installed app via scheme, then redirect to Play Store
-        window.location.href = "redkin://";
-      }
-      setTimeout(function () {
-        window.location.replace(playUrl);
-      }, 1200);
-    })();
-  </script>
+ 
 </body>
 </html>
   
