@@ -1,31 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Redkin - Connect & Save Lives</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RedKin — Blood Donor Network &amp; Daily Health Companion</title>
+
+  <!-- Open Graph / WhatsApp / Messenger / Telegram Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RedKin" />
+  <meta property="og:url" content="https://kranti99.github.io/Redkin/" />
+  <meta property="og:title" content="Join me on RedKin — Blood Donor Network &amp; Health Tracker" />
+  <meta property="og:description" content="Find compatible blood donors nearby, send urgent SOS blood requests, and track water, pills, sleep, and vitals locally." />
+  <meta property="og:image" content="https://kranti99.github.io/Redkin/og-banner.png" />
+
+  <!-- Twitter / X Preview -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="RedKin — Blood Donor Network &amp; Health Companion" />
+  <meta name="twitter:description" content="Free community Blood Donor Network &amp; Daily Health Companion on Google Play." />
+  <meta name="twitter:image" content="https://kranti99.github.io/Redkin/og-banner.png" />
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body {
+      min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(160deg, #fff1f2 0%, #ffffff 55%, #ecfdf5 100%);
+      padding: 24px; color: #0f172a;
+    }
+    .card {
+      width: 100%; max-width: 400px; background: #ffffff; border: 1px solid #fecdd3;
+      border-radius: 28px; padding: 28px 24px; text-align: center;
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+    }
+    .badge {
+      display: inline-block; background: #d1fae5; color: #047857; font-size: 11px;
+      font-weight: 800; padding: 4px 10px; border-radius: 999px; margin-bottom: 12px;
+      text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    h1 { font-size: 28px; font-weight: 900; color: #0f172a; margin-bottom: 6px; }
+    h1 span { color: #e11d48; }
+    p { font-size: 14px; color: #475569; line-height: 1.5; margin-bottom: 20px; }
+    .btn {
+      display: block; width: 100%; background: #e11d48; color: #ffffff; text-decoration: none;
+      font-weight: 800; font-size: 15px; padding: 14px 18px; border-radius: 16px;
+      margin-bottom: 10px;
+    }
+    .btn-secondary {
+      display: block; width: 100%; background: #f1f5f9; color: #334155; text-decoration: none;
+      font-weight: 700; font-size: 13px; padding: 12px 16px; border-radius: 14px;
+    }
+    .note { font-size: 12px; color: #64748b; margin-top: 14px; margin-bottom: 0; }
+  </style>
 </head>
 <body>
-    <header>
+      <header>
         <a href="index.html" class="logo"><span class="heart">❤️</span> Redkin</a>
         <nav>
             <a href="privacy.html">Privacy</a>
             <a href="deletion.html">Data Deletion</a>
         </nav>
     </header>
+  <div class="card">
+    <div class="badge">Verified Official App</div>
+    <h1>Red<span>Kin</span></h1>
+    <p>Blood Donor Network &amp; Daily Health Companion — Emergency SOS, Nearby Donor Radar, Pill &amp; Water Reminders.</p>
 
-    <main class="hero">
-        <h1>Connect. Donate. Save Lives.</h1>
-        <p>Redkin helps you find blood donors nearby and connects you with people of similar blood types in times of need. Join our community today.</p>
-        
-        <div style="margin-top: 3rem;">
-            <p style="margin-bottom: 1rem; font-weight: bold;">Experience Redkin on your mobile device:</p>
-            <a href="#" class="download-btn">Download on Google Play</a>
-        </div>
-    </main>
+    <a id="playLink" class="btn" href="https://play.google.com/store/apps/details?id=com.redkin.app.health">
+      Download on Google Play
+    </a>
+    <a class="btn-secondary" href="redkin://">Open RedKin App</a>
 
-    <footer>
+    <p class="note">Redirecting to Google Play Store…</p>
+  </div>
+   <footer>
         <p>&copy; 2026 Redkin App. All rights reserved.</p>
         <div style="margin-top: 1rem;">
             <a href="privacy.html">Privacy Policy</a> | 
@@ -33,5 +79,23 @@
             <a href="deletion.html">Data Deletion</a>
         </div>
     </footer>
+  <script>
+    (function () {
+      var playUrl = "https://play.google.com/store/apps/details?id=com.redkin.app.health";
+      var isAndroid = /Android/i.test(navigator.userAgent || "");
+      if (isAndroid) {
+        // Try opening installed app via scheme, then redirect to Play Store
+        window.location.href = "redkin://";
+      }
+      setTimeout(function () {
+        window.location.replace(playUrl);
+      }, 1200);
+    })();
+  </script>
 </body>
 </html>
+  
+
+
+ 
+
